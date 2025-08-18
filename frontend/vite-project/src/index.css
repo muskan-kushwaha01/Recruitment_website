@@ -1,68 +1,184 @@
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Delius&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+.font1{
+  font-family: "Delius", cursive;
+  font-weight: 800;
+  font-style: normal;
+  /* font-size: larger; */
 }
-
-a {
+.font2{
+    font-family: "Delius", cursive;
+}
+.font3{
+  font-family: "Delius", cursive;
+  font-weight: 600;
+  font-size: 20px;
+  font-style: normal;
+}
+.font4{
+  font-family: "Delius", cursive;
   font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
+  font-size: 15px;
 
-body {
-  margin: 0;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
 }
-
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+.bgimg{
+  background-image: url('/src/assets/p.png');
+  background-repeat: repeat;
+  background-position: center;
+  background-size: contain;
+   
+               
 }
-
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
+.animation1{
+  animation: revealHeight 1.2s ease-out forwards;
+  transform-origin: top;
 }
-button:hover {
-  border-color: #646cff;
+@keyframes revealHeight {
+  0%   { clip-path: inset(50% 0 50% 0 round 9999px); }
+  100% { clip-path: inset(0 0 0 0 round 9999px); }
 }
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
   }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
+  50% {
+    transform: translateY(-5px);
   }
 }
+
+.floating {
+  animation: float 3s ease-in-out infinite;
+}
+/* Fade in (opacity from 0 → 1) */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+     
+  }
+  50% {
+    opacity: 0.5;
+   
+  }
+  100%{
+    opacity: 1;
+  }
+}
+@keyframes wiggle {
+  0%, 100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+.wiggling {
+  animation: wiggle 2s ease-in-out infinite;
+}
+
+/* Slide in from right */
+.fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Classes to use in your JSX */
+
+
+.slide-in-right {
+  animation: slideInRight 1s ease-out forwards;
+}
+.btn-primary {
+  background-color: #22c55e;
+  color: white;
+  height: 50px;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  transition: transform 0.2s;
+}
+.btn-primary:hover {
+  transform: scale(1.05);
+  border: 1px solid rgb(89, 125, 203);
+}
+.btn-primary1 {
+  background-color: #aec337;
+  color: white;
+  height: 50px;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  transition: transform 0.2s;
+}
+.btn-primary1:hover {
+  transform: scale(1.05);
+  border: 1px solid rgb(89, 125, 203);
+}
+.paper {
+      width: 300px;
+      height: 400px;
+      background: white;
+      border: 1px solid #ccc;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      animation: crumple 2s ease forwards;
+    }
+
+    @keyframes crumple {
+      0% {
+        transform: scale(1.2) rotate(-10deg) skewX(10deg);
+        filter: brightness(0.8) contrast(1.2);
+      }
+      50% {
+        transform: scale(0.9) rotate(5deg) skewY(8deg);
+        filter: brightness(1.1) contrast(0.9);
+      }
+      100% {
+        transform: scale(1) rotate(0) skew(0);
+        filter: brightness(1) contrast(1);
+      }
+    }
+
+.comma {
+  display: inline-block; /* allow transform */
+  animation: spinComma 3s infinite; /* adjust duration */
+}
+
+@keyframes spinComma {
+  0% {
+    transform: rotate(0deg);
+  }
+  33% {
+    transform: rotate(90deg);
+  }
+ 
+  100% {
+    transform: rotate(0deg);
+  }
+}
+    svg {
+      width: 400px;
+      height: 200px;
+    }
+
+     svg {
+      width: 400px;
+      height: 200px;
+    }
+
+    line {
+      stroke: rgb(33, 192, 115);
+      stroke-width: 4;
+      stroke-dasharray: 20 20;   /* length of visible part of line */
+      stroke-dashoffset: 0;  /* start offscreen */
+      animation: moveLine 1s linear infinite;
+    }
+
+    @keyframes moveLine {
+      to {
+     stroke-dashoffset: -40;
+  }
+    }
