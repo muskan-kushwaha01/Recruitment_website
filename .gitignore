@@ -1,0 +1,17 @@
+# Frontend (e.g., React/Vue)
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/.DS_Store
+
+# Backend (e.g., Node.js/Express)
+backend/node_modules/
+backend/.env
+backend/logs/
+backend/*.log
+
+# General
+.DS_Store
+.idea/
+.vscode/
+*.tmp
