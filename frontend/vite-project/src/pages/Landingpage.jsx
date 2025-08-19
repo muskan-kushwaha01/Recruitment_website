@@ -2,6 +2,7 @@ import React from 'react'
 
 const LandingPage = () => {
   return (
+    
     <div className='fade-in'>
         <nav className='flex justify-center items-center pt-8 pb-8 '>
             <div className='flex w-[17%] ml-[6vw]'>
@@ -26,7 +27,7 @@ const LandingPage = () => {
         
         
         
-        
+        <div className="flex items-center justify-center h-screen">
         <main className='mt-[15vh] '>
             <div className='flex justify-center items-center'>
                 <img src='/src/assets/lines.png' className='absolute top-45 left-80 text-center h-[12vh] comma'></img>
@@ -57,6 +58,7 @@ const LandingPage = () => {
                 <img src='/src/assets/btimg.png' className='absolute top-90 right-0  text-center floating '></img>
             </div>
         </main>
+        </div>
     </div>
   )
 }

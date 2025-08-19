@@ -1,6 +1,7 @@
 import React from 'react'
 import LandingPage from './pages/Landingpage'
 import AboutUs from './pages/AboutUs';
+import Perks from './pages/perks';
 
 
 const App = () => {
@@ -8,6 +9,7 @@ const App = () => {
     <div  className=''>
       <LandingPage  />
       <AboutUs/>
+      <Perks />
       {/* <Domain/> */}
     </div>
   )

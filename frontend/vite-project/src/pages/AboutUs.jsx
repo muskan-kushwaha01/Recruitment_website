@@ -60,16 +60,16 @@ const AboutUs = () => {
         </div>
 
         {/* RIGHT: Stacked Cards */}
-        <div className="cards-column">
-          <div className="card card-blue">
+        <div className="aboutCards-column">
+          <div className="aboutCard card-blue">
             <p>Comfy rooms</p>
             <img src={card1} alt="Rooms" />
           </div>
-          <div className="card card-white">
+          <div className="aboutCard card-white">
             <p>Digital education</p>
             <img src={card2} alt="Education" />
           </div>
-          <div className="card card-green">
+          <div className="aboutCard card-green">
             <p>Seminar Hall</p>
             <img src={card3} alt="Seminar" />
           </div>
