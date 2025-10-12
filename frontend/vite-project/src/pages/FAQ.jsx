@@ -1,6 +1,7 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+import Footer from "../components/Footer";
 
 const faqs = [
   {
@@ -32,6 +33,7 @@ const Faq = () => {
   };
 
   return (
+    
     <div className="bg-[#f2ebd5] min-h-screen flex flex-col items-center py-12 overflow-hidden pb-[10vh]">
       {/* Heading */}
       <div className="flex flex-col justify-center items-center mb-12">
@@ -123,7 +125,8 @@ const Faq = () => {
           ))}
         </div>
       </div>
-    </div>
+      </div>
+
   );
 };
 

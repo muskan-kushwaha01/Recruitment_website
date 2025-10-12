@@ -29,9 +29,9 @@ const Domain = () => {
 
   return (
     <>
-    <div className="bg-[#f2ebd5] mt-[15vh] flex flex-col justify-center items-center">
+    <div className="bg-[#f2ebd5] mt-[15vh] flex flex-col my-{20px} justify-center items-center">
     <h1 className='text-6xl font-bold mb-[5vh] pt-[5vh] text-center'>DOMAINS</h1>
-    <div className="flex flex-col justify-center items-center space-y-16 w-4/5 mt-9 overflow-x-hidden">
+    <div className="flex flex-col justify-center items-center space-y-16 w-4/5 mt-9 my-10 overflow-x-hidden">
       {data.map((item, index) => {
         const isReversed = index % 2 === 1;
         const isVisible = visibleCards.includes(index);

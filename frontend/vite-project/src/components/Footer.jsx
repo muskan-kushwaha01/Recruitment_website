@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from "react";
-import  "../index.css";
 import { FaFacebookF, FaLinkedinIn, FaInstagram } from "react-icons/fa";
 
 const Footer = () => {
@@ -30,31 +29,27 @@ const Footer = () => {
   }, []);
 
   return (
-    <footer 
-      ref={footerRef}
-      className={`${footstyles.footer} ${isVisible ? footstyles.visible : ''}`}
-    >
-      <div className={footstyles.topSection}>
-        <div className={`${footstyles.about} ${isVisible ? footstyles.animateContent : ''}`}>
-          <div className={footstyles.logo}>
-            <img
-              src="https://via.placeholder.com/50" 
-              alt="Internware Logo"
-            />
+    <footer ref={footerRef} className={`footer ${isVisible ? "visible" : ""}`}>
+      <div className="top-section">
+        {/* About Section */}
+        <div className={`about ${isVisible ? "animateContent" : ""}`}>
+          <div className="logo">
+            <img src="https://via.placeholder.com/50" alt="Internware Logo" />
             <span>Internware</span>
           </div>
           <p>
             Connecting talented students with valuable opportunities that foster
             growth and real-world experience.
           </p>
-          <div className={footstyles.socialIcons}>
-            <a href="#" className={footstyles.iconLink}><FaFacebookF /></a>
-            <a href="#" className={footstyles.iconLink}><FaLinkedinIn /></a>
-            <a href="#" className={footstyles.iconLink}><FaInstagram /></a>
+          <div className="social-icons">
+            <a href="#"><FaFacebookF /></a>
+            <a href="#"><FaLinkedinIn /></a>
+            <a href="#"><FaInstagram /></a>
           </div>
         </div>
 
-        <div className={`${footstyles.links} ${isVisible ? footstyles.animateContent : ''}`}>
+        {/* Quick Links */}
+        <div className={`links ${isVisible ? "animateContent" : ""}`}>
           <h3>Quick Links</h3>
           <ul>
             <li>Home</li>
@@ -65,7 +60,8 @@ const Footer = () => {
           </ul>
         </div>
 
-        <div className={`${footstyles.contact} ${isVisible ? footstyles.animateContent : ''}`}>
+        {/* Contact Section */}
+        <div className={`contact ${isVisible ? "animateContent" : ""}`}>
           <h3>Contact Us</h3>
           <p>📍 IITM, D-29, Institutional Area, Janakpuri, New Delhi, Delhi 110058</p>
           <p>✉️ query@iitminternware.com</p>
@@ -73,7 +69,8 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className={`${footstyles.bottomSection} ${isVisible ? footstyles.animateContent : ''}`}>
+      {/* Bottom Section */}
+      <div className={`bottom-section ${isVisible ? "animateContent" : ""}`}>
         <hr />
         <p>© InternWare. All rights reserved.</p>
       </div>

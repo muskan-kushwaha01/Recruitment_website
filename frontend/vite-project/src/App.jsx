@@ -4,18 +4,21 @@ import AboutUs from './pages/AboutUs';
 import Perks from './pages/perks';
 import Domain from './pages/Domain';
 import Faq from './pages/FAQ';
-import Footer from './components/Footer';
+import DomainSelection from './pages/DomainSelect';
+
 
 
 const App = () => {
   return (
     <div  className=''>
-      <LandingPage  />
+     {/* <LandingPage  />
       <AboutUs/>
       <Perks />
-      {/*<Domain />
+      <Domain />
       <Faq />
-      <Footer/>*/}
+*/}
+<DomainSelection/>
+
      
     </div>
   )

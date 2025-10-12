@@ -1,24 +1,27 @@
 @import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&family=Delius&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+*{
+  font-family: "Anton", sans-serif;
+
+}
+
 .font1{
-  font-family: "Delius", cursive;
+  font-family: "Anton";
   font-weight: 800;
   font-style: normal;
   /* font-size: larger; */
 }
 .font2{
-    font-family: "Delius", cursive;
+    font-family: "Anton";
 }
 .font3{
-  font-family: "Delius", cursive;
+  font-family: "Anton";
   font-weight: 600;
   font-size: 20px;
   font-style: normal;
 }
 .font4{
-  font-family: "Delius", cursive;
+  font-family: "Anton";
   font-weight: 500;
   font-size: 15px;
 
@@ -519,35 +522,44 @@
 
 /* Heading */
 .heading {
-
+  position: fixed;
+font-size:60px;
   top: 40px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 1000;
+  left: 43%;
+
   text-align: center;
-  font-size: 44px;
+
   font-weight: bold;
   color: #333;
   letter-spacing: 2px;
   animation: perkfadeDown 1.2s ease-in-out;
-  position: fixed;
+  position: absolute;
 }
 
 .perkcontainer {
-  position: absolute;      
-  min-height: 100vh;        /* full screen height */
+  position: relative;
+  max-height: 5000px;       
+  padding: 40px 20px 60px; 
   display: flex;
   flex-direction: column;
-  justify-content: center;  /* centers cards vertically */
+  justify-content: center;
   align-items: center;
-  padding: 40px 20px;}
+  background-color: #ff9b44;
+}
 
 
-/* Card Styling */
+  .perklayout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    max-height:5000px;
+  }
+
 .perkcard {
   position: sticky;
-  top: 140px;
-  left:50px;
+  top: 170px;
+  left:230px;
   width: 900px;
   max-width: 85%;
   height: 420px;
@@ -560,7 +572,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-
+ 
   /* Fancy shadows */
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25),
               inset 5px 5px 15px rgba(255, 255, 255, 0.6),
@@ -635,13 +647,7 @@
 }
 
 
-.perklayout {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  width: 100%;
-  min-height: 100vh;
-}
+
 
 .perkcards-section {
   flex: 1;
@@ -657,29 +663,12 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  bottom: 20px;   
+  bottom: 20px;  
+  margin-top:0;
 
 }
 
-.arrow-shape {
-  width: 315px;   
-  height: 90px;
-  background-color: #3a190659;
-  right:-2px;
-  top:5px;
-  /* reversed arrow → pointing LEFT */
-  clip-path: polygon(
-    20% 0,   /* top slant inwards */
-    0 50%,   /* left tip */
-    20% 100%,/* bottom slant inwards */
-    100% 100%,/* bottom right corner */
-    100% 0   /* top right corner */
-  );
-  border: 5px solid #3a190659;
-  position: fixed;
-  transform: translateX(150px); /* start off-screen on right */
-  animation: perkslideIn 1s ease forwards;
-}
+
 
 /* Right → Left animation */
 @keyframes perkslideIn {
@@ -873,4 +862,105 @@
 .bottomSection hr {
   border: 1px solid #000;
   margin-bottom: 12px;
+}
+
+.domain-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f9fafc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f1a36e;
+}
+
+/* Title */
+.page-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 50px;
+  color: #333;
+  text-align: center;
+}
+
+/* Grid layout */
+.domain-grid {
+ 
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 50px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Card styling */
+.domain-card {
+  background: white;
+  border: 2px solid #ddd;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.domain-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  border-color: #999;
+}
+
+.domain-card.selected {
+  border-color: #41af01;
+  background: #e0ffd2;
+  border-width: 3px;
+  box-shadow: 0 6px 16px rgba(67, 192, 9, 0.25);
+}
+
+.domain-image {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.domain-name {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.domain-description {
+  font-size: 0.95rem;
+  color: #555;
+  text-align: left;
+  line-height: 1.5;
+  white-space: pre-line; 
+}
+
+.submit-btn {
+ 
+  margin-bottom: 50px;
+  margin-top: 60px;
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+  transition: transform 0.2s ease;
+}
+hr {
+  border: none; 
+  border-top: 2px solid #030303; 
+  margin: 20px 0; 
+}
+.submit-btn:hover {
+  background: #15803d;
+  transform: translateY(-3px);
 }
